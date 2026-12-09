@@ -1,5 +1,6 @@
 #pragma once
 #include <iostream>
+#include "Taxi.h"
 using std::cout;
 using std::endl;
 
@@ -36,7 +37,8 @@ public:
 	void show() { 
 		DNode<U>* p = head;
 		while (p != nullptr) {
-			cout << p->info << " ";
+			//cout << p->info << " ";
+			p->info.showInfo();
 			p = p->next;
 		}
 	}

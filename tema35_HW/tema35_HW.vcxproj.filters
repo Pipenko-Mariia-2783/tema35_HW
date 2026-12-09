@@ -18,9 +18,15 @@
     <ClCompile Include="tema35_HW.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Taxi.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="MyDList.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Taxi.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

@@ -139,10 +139,12 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Taxi.cpp" />
     <ClCompile Include="tema35_HW.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="MyDList.h" />
+    <ClInclude Include="Taxi.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
